@@ -1,0 +1,14 @@
+{
+  "hosts": [
+    {"name": "Google DNS",  "host": "8.8.8.8"},
+    {"name": "Cloudflare",  "host": "1.1.1.1"},
+    {"name": "Google",      "host": "google.com"},
+    {"name": "Yandex",      "host": "ya.ru"},
+    {"name": "Host 5",      "host": ""},
+    {"name": "Host 6",      "host": ""},
+    {"name": "Host 7",      "host": ""},
+    {"name": "Host 8",      "host": ""}
+  ],
+  "interval_minutes": 15,
+  "ping_duration_seconds": 30
+}
